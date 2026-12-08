@@ -1,10 +1,12 @@
 import pyfiglet
 
-#독스트링 """..."""
+#독스트링 | """..."""
 #함수 첫줄 설명서
-#매개변수 타입 힌트 :str
+
+#매개변수 타입 힌트 | :str
 #받을 값의 자료형 표시
-#반환타입 힌트 -> int
+
+#반환타입 힌트 | -> int
 #돌려줄 값의 자료형 표시
 
 def print_figlet(sentence: str) -> None:
