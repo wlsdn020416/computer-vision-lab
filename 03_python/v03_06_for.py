@@ -5,4 +5,3 @@ mixed = [1, 2, 3, "four", "five", True, False]
 
 for index, item in enumerate(mixed):
     print(f"index: {index}, item: {item}")
-
