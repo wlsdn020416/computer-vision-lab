@@ -21,3 +21,10 @@ while number > 0:
     print(number)
     number -= 1
 print("카운트다운 완료!")
+
+#while + 숫자조건 - 카운트업
+count = 0
+while count < 5:
+    print(count)
+    count += 1
+print("카운트업 완료!")
