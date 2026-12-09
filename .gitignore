@@ -3,3 +3,9 @@
 
 # VS Code 개인 설정
 .vscode/
+
+# velog 글 초안
+velog/
+
+# 개인 메모
+/memo.txt
