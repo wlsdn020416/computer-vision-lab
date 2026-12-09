@@ -3,6 +3,9 @@
 /05_YOLO/01_basic/images/
 /make_cls_yolo_model/
 
+# YOLO 모델 가중치
+yolo*.pt
+
 # VS Code 개인 설정
 .vscode/
 
