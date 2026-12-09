@@ -53,11 +53,11 @@ ax[1,2].set_title("Gray")
 
 plt.show()
 
-# # 6. 이미지 저장
-# img_rotate.save("/captured_images/img_ratated.jpg")
-# img_brightness.save("/captured_images/img_brightness.jpg")
-# img_flip.save("/captured_images/img_filp.jpg")
-# img_blur.save("/captured_images/img_blur.jpg")
-# img_gray.save("/captured_images/img_gray.jpg")
+# 6. 이미지 저장
+img_rotate.save("./img_ratated.jpg")
+img_brightness.save("./img_brightness.jpg")
+img_flip.save("./img_filp.jpg")
+img_blur.save("./img_blur.jpg")
+img_gray.save("./img_gray.jpg")
 
-# print("이미지가 성공적으로 저장되었습니다.")
+print("이미지가 성공적으로 저장되었습니다.")

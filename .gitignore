@@ -1,6 +1,7 @@
 # cv2 촬영 실습으로 저장되는 사진
 04_data/captured_images/
 /05_YOLO/01_basic/images/
+/make_cls_yolo_model/
 
 # VS Code 개인 설정
 .vscode/
