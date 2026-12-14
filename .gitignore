@@ -8,6 +8,7 @@ make_cls_yolo_model/
 # YOLO 실행 산출물과 로컬 실습 영상
 runs/
 /05_YOLO/02_advance/distence/people_distance.mp4
+/05_YOLO/02_advance/distence/people_distance_status.mp4
 /05_YOLO/02_advance/face_blur/people_blur.mp4
 
 # YOLO 모델 가중치

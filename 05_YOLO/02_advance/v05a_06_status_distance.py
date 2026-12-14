@@ -1,7 +1,7 @@
 from ultralytics import solutions
 import cv2
 
-cap = cv2.VideoCapture("05_YOLO/02_advance/distence/people_distance.mp4")
+cap = cv2.VideoCapture("05_YOLO/02_advance/distence/people_distance_status.mp4")
 
 distence = solutions.DistanceCalculation(
     model = "yolo11n.pt",
@@ -44,7 +44,7 @@ while cap.isOpened():
         status = "DANGER"
 
     #출력
-    print(f"[거리] {pixel_distance}px [상태] {status}")
+    print(f"[거리] {pixel_distance:.2f}px [상태] {status}")
 
 cap.release()
 cv2.destroyAllWindows()
