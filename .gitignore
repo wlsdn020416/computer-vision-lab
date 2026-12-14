@@ -1,10 +1,20 @@
 # cv2 촬영 실습으로 저장되는 사진
 04_data/captured_images/
 /05_YOLO/01_basic/images/
-/make_cls_yolo_model/
+
+# YOLO 분류 모델 실습 폴더
+make_cls_yolo_model/
+
+# YOLO 실행 산출물과 로컬 실습 영상
+runs/
+/05_YOLO/02_advance/distence/people_distance.mp4
+/05_YOLO/02_advance/face_blur/people_blur.mp4
+
+# 이메일 인증 정보가 담긴 로컬 알림 실습 파일
+/05_YOLO/02_advance/v05a_03_alarm.py
 
 # YOLO 모델 가중치
-yolo*.pt
+*.pt
 
 # VS Code 개인 설정
 .vscode/
