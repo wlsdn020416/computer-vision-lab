@@ -10,9 +10,6 @@ runs/
 /05_YOLO/02_advance/distence/people_distance.mp4
 /05_YOLO/02_advance/face_blur/people_blur.mp4
 
-# 이메일 인증 정보가 담긴 로컬 알림 실습 파일
-/05_YOLO/02_advance/v05a_03_alarm.py
-
 # YOLO 모델 가중치
 *.pt
 
