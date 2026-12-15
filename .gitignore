@@ -11,6 +11,15 @@ runs/
 /05_YOLO/02_advance/distence/people_distance_status.mp4
 /05_YOLO/02_advance/face_blur/people_blur.mp4
 
+# YOLO 심화 실습 데이터, 결과물, 모델 파일
+/demo_data/
+/images/
+/images.zip
+/sahi/
+/output_result.jpg
+/ultralytics.mp4
+/clip_b32_datacomp.ts
+
 # YOLO 모델 가중치
 *.pt
 
