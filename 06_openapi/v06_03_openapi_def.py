@@ -46,4 +46,4 @@ def its_cctv(cctv_index: int = 77) -> str:
     )
     #CCTV 영상 출력
     test_url = cctv_play["cctvurl"][cctv_index]
-    print(f"선택된 CCTV URL : {test_url}")
+    return test_url

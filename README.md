@@ -12,3 +12,5 @@
 | 04 | [`04_data/`](04_data/README.md) | 공개 데이터 탐색, OpenCV 웹캠 촬영, 예약 수집, 이미지 증강 |
 | 05-1 | [`05_YOLO/01_basic/`](05_YOLO/01_basic/) | [YOLO 탐지 원리와 IoU·NMS](05_YOLO/01_basic/README.md), YOLO11 분류·탐지·포즈 추정·세그멘테이션, 추론 결과 저장과 클래스 필터링, 영상 스트림 실시간 탐지 |
 | 05-2 | [`05_YOLO/02_advance/`](05_YOLO/02_advance/) | 객체 추적, 히트맵, 이메일 알림, 객체·얼굴 블러, 두 객체 사이의 거리 측정과 상태 표시, 구역별 객체 수와 선 통과 카운트, SAHI 작은 객체 탐지, 차량 속도 추정, SAM·FastSAM 세그멘테이션, 이미지 검색, Streamlit 추론 화면 |
+| 06 | [`06_openapi/`](06_openapi/) | `.env`로 API 키 관리, ITS 공개 API로 CCTV 목록 조회, 받아온 CCTV 영상에 YOLO11 탐지 적용 |
+| 07 | [`07_groq/`](07_groq/) | Groq API 기본 호출, 시스템 프롬프트와 대화 기록을 이어 붙인 터미널 챗봇 |
