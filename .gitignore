@@ -23,6 +23,9 @@ runs/
 # YOLO 모델 가중치
 *.pt
 
+# API 키 등 환경 변수
+.env
+
 # VS Code 개인 설정
 .vscode/
 
