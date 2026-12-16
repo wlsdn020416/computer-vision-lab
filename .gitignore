@@ -43,3 +43,7 @@ velog/
 
 # Python 바이트코드 캐시
 __pycache__/
+
+# OCR 실습 이미지 (타인 저작물: 책 판권 페이지, 영어 학습 카드)
+/10_ocr/image1.jpg
+/10_ocr/image2.jpg

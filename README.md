@@ -16,3 +16,4 @@
 | 07 | [`07_groq/`](07_groq/) | Groq API 기본 호출, 시스템 프롬프트와 대화 기록을 이어 붙인 터미널 챗봇 |
 | 08 | [`08_huggingface/`](08_huggingface/README.md) | Hugging Face 모델 페이지와 Access Token, Inference Providers로 DeepSeek-V3.2 텍스트 생성과 FLUX.1-dev 이미지 생성 호출 |
 | 09 | [`09_transfomers/`](09_transfomers/README.md) | Transformer 구조와 pipeline, all-MiniLM 임베딩 코사인 유사도, DistilBERT 감정 분석, GPT-2 텍스트 생성, T5 요약, MyMemory 번역기를 결합한 한국어 처리 |
+| 10 | [`10_ocr/`](10_ocr/README.md) | OCR 처리 과정, Tesseract 설치와 언어 데이터, pytesseract로 영어·한국어·한영 혼합 이미지 텍스트 추출, 흑백 변환·확대·이진화 전처리 |
