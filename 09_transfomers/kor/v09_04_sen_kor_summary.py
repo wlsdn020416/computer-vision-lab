@@ -7,7 +7,7 @@ text = """
 """
 
 summary = summarizer(
-    v09_00_sen_trans_def.trans_en_to_en(text),
+    v09_00_sen_trans_def.trans_ko_to_en(text),
     min_length=20,  
     max_length=60,   
     do_sample=False  

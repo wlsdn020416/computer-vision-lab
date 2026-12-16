@@ -3,7 +3,7 @@ import v09_00_sen_trans_def
 
 generator = pipeline("text-generation", model="gpt2") 
 
-answer = v09_00_sen_trans_def.trans_en_to_en(input("생성될 문장을 입력해주세요. : "))
+answer = v09_00_sen_trans_def.trans_ko_to_en(input("생성될 문장을 입력해주세요. : "))
 
 result = generator(
     answer,

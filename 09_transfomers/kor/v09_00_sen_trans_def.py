@@ -9,7 +9,7 @@ def trans_en_to_ko(sentence):
     
     return translated_sen
 
-def trans_en_to_en(sentence):
+def trans_ko_to_en(sentence):
     """
     주어진 한국어 문장 -> 영어 번역 함수
     """

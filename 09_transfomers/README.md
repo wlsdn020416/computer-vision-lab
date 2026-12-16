@@ -292,12 +292,12 @@ MyMemoryTranslator(source='en-US', target='ko-KR').translate("Hello")
 | 함수 | 방향 |
 |---|---|
 | `trans_en_to_ko(sentence)` | 영어 → 한국어 |
-| `trans_en_to_en(sentence)` | 한국어 → 영어 (이름과 달리 한 → 영 번역) |
+| `trans_ko_to_en(sentence)` | 한국어 → 영어 |
 
 ```python
 import v09_00_sen_trans_def
 
-text_en = v09_00_sen_trans_def.trans_en_to_en("나 오늘 기분 완전 최고야")
+text_en = v09_00_sen_trans_def.trans_ko_to_en("나 오늘 기분 완전 최고야")
 ```
 
 ---
