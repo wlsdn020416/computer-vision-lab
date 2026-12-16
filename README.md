@@ -15,3 +15,4 @@
 | 06 | [`06_openapi/`](06_openapi/) | `.env`로 API 키 관리, ITS 공개 API로 CCTV 목록 조회, 받아온 CCTV 영상에 YOLO11 탐지 적용 |
 | 07 | [`07_groq/`](07_groq/) | Groq API 기본 호출, 시스템 프롬프트와 대화 기록을 이어 붙인 터미널 챗봇 |
 | 08 | [`08_huggingface/`](08_huggingface/README.md) | Hugging Face 모델 페이지와 Access Token, Inference Providers로 DeepSeek-V3.2 텍스트 생성과 FLUX.1-dev 이미지 생성 호출 |
+| 09 | [`09_transfomers/`](09_transfomers/README.md) | Transformer 구조와 pipeline, all-MiniLM 임베딩 코사인 유사도, DistilBERT 감정 분석, GPT-2 텍스트 생성, T5 요약, MyMemory 번역기를 결합한 한국어 처리 |
